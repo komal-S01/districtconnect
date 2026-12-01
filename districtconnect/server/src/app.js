@@ -38,6 +38,7 @@ app.use('/api/dashboard', require('./routes/dashboard'));
 app.use('/api/reports', require('./routes/reports'));
 app.use('/api/activity', require('./routes/activity'));
 app.use('/api/uploads', require('./routes/uploads'));
+app.use('/api/setup', require('./routes/setup'));
 app.use('/api', notFound);
 
 // Once the React app is built (npm run build), the API also serves it on the same port.
