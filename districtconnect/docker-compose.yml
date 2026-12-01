@@ -1,0 +1,13 @@
+# Optional: runs MongoDB in Docker if you don't want to install it.
+#   docker compose up -d
+# Then keep MONGO_URI=mongodb://127.0.0.1:27017/districtconnect in server/.env
+services:
+  mongo:
+    image: mongo:7
+    restart: unless-stopped
+    ports:
+      - "27017:27017"
+    volumes:
+      - mongo-data:/data/db
+volumes:
+  mongo-data:

@@ -1,0 +1,20 @@
+{
+  "name": "districtconnect",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Integrated District Dashboard and Administrative Workflow Management System (MERN)",
+  "scripts": {
+    "setup": "npm install && npm install --prefix server && npm install --prefix client && node scripts/setup-env.js",
+    "setup:demo": "npm install --prefix server mongodb-memory-server@10.1.2 && node scripts/setup-env.js --demo",
+    "dev": "concurrently -n api,web -c green,cyan \"npm run dev --prefix server\" \"npm run dev --prefix client\"",
+    "seed": "npm run seed --prefix server",
+    "build": "npm run build --prefix client",
+    "start": "npm run build && npm start --prefix server"
+  },
+  "devDependencies": {
+    "concurrently": "9.0.1"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
